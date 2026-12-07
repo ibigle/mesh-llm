@@ -4270,6 +4270,7 @@ dependencies = [
 name = "mesh-llm-nodejs"
 version = "0.81.0-rc.2"
 dependencies = [
+ "mesh-llm-client",
  "mesh-llm-sdk",
  "napi",
  "napi-build",
@@ -4527,11 +4528,14 @@ dependencies = [
 name = "mesh-llm-types"
 version = "0.81.0-rc.2"
 dependencies = [
+ "anyhow",
+ "base64 0.23.1",
  "hex",
  "serde",
  "serde_json",
  "sha2 0.11.0",
  "skippy-model-artifact",
+ "skippy-model-ref",
 ]
 
 [[package]]
@@ -7241,9 +7245,9 @@ dependencies = [
 
 [[package]]
 name = "serde_json"
-version = "1.0.151"
+version = "1.0.157"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "c841b55ecdae098c80dcae9cf767f6f8a0c2cdb3416bbef72181df4d0fe73f14"
+checksum = "debc07d7854b58dfc9e9b75c1ed833dbc8fa7e5a1458fc0c7e33d217567eb9cc"
 dependencies = [
  "itoa",
  "memchr",
